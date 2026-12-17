@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href = "{{url_for('static',filename = 'style.css')}}">
+    <title>Student Performance Predition website</title>
+</head>
+<body>
+    <form action='/predict' method = 'post'>
+        <center>
+        <div id="main_container">
+        <table>
+            <tr>
+                <td><label for="scholarship">Scholarship: </label></td>
+                <td><input type="number" name="name1" id="scholarship" placeholder="Enter the % of scholarship"></td>
+            </tr>
+            <tr>
+                <td><label for = "sports_activity">Sports Activity: </label></td>
+                <td><input type="text" name="name2" id="sports_activity" placeholder="yes/no"></td>
+            </tr>
+            <tr>
+                <td><label for = "weekly_study_hours">Weekly Study Hours: </label></td>
+                <td><input type="number" name="name3" id="weekly_study_hours" placeholder="Enter the number of hours"></td>
+            </tr>
+            <tr>
+                <td><label for = "attendance">Attendance: </label></td>
+                <td><input type="text" name="name4" id="attendance" placeholder="Never/Sometimes/Always"></td>
+            </tr>
+            <tr>
+                <td><label for="Reading">Reading: </label></td>
+                <td><input type="text" name="name5" id="Reading" placeholder="yes/no"></td>
+            </tr>
+            <tr>
+                <td><label for="Listening_in_Class">Listening in Class: </label></td>
+                <td><input type="text" name="name6" id="Listening_in_Class" placeholder="yes/no"></td>
+            </tr>
+            <tr>
+                <td><label for="project_work">Project Work:</label></td>
+                <td><input type="text" name="name7" id="project_work" placeholder="yes/no"></td>
+            </tr>
+            <tr>
+                <td><label for="submit">Submit: </label></td>
+                <td><input type="submit" value="Predict" id="submit" name="submit"></td>
+            </tr>
+        </table>
+        <h3>
+            Prediction: {{prediction}}
+        </h3>
+    </form>
+    </div>
+    </center>
+</body>
+</html>
